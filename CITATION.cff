@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version and record the configuration used in your study."
+type: software
+title: "Cooperation and Competition Task"
+authors:
+  - given-names: Reza
+    family-names: Shams
+version: "4.4.5"
+url: "https://github.com/RSH-CODEDev/cooperation-competition-task/releases/tag/v4.4.5"
+license: MIT
