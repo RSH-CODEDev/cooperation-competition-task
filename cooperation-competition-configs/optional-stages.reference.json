@@ -1,0 +1,167 @@
+{
+  "slides": {
+    "seasons": {
+      "task": {
+        "sections": [
+          {
+            "section": "q-note",
+            "slides": [
+              9
+            ],
+            "timeouts": [
+              3000
+            ],
+            "events": [
+              null
+            ],
+            "attunes": [
+              "next"
+            ],
+            "triggers": [
+              "blockEnd"
+            ]
+          },
+          {
+            "section": "Intercurrent-Psycho",
+            "slides": [
+              10
+            ],
+            "timeouts": [
+              null
+            ],
+            "events": [
+              [
+                "ArrowUp",
+                "ArrowLeft",
+                "ArrowRight"
+              ]
+            ]
+          },
+          {
+            "section": "blk-fixation",
+            "slides": [
+              11
+            ],
+            "timeouts": [
+              3000
+            ],
+            "events": [
+              null
+            ],
+            "attunes": [
+              "next"
+            ]
+          }
+        ]
+      },
+      "feeding": {
+        "sections": [
+          {
+            "section": "emotional-sustenance",
+            "slides": [
+              18
+            ],
+            "timeouts": [
+              null
+            ],
+            "events": [
+              "ArrowUp"
+            ],
+            "triggers": [
+              "feedingStart"
+            ]
+          },
+          {
+            "section": "Feedback",
+            "slides": [
+              19
+            ],
+            "timeouts": [
+              null
+            ],
+            "events": [
+              [
+                "ArrowUp",
+                "ArrowLeft",
+                "ArrowRight"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "values": {
+    "supports": {
+      "sameChooses": -3
+    },
+    "repetitiveSelectionLimit": 3
+  },
+  "manipulation": {
+    "emotional_sustenance": {
+      "Positive": "You have received positive feedback.",
+      "Negative": "You have received negative feedback."
+    },
+    "questions": {
+      "Intercurrent-Psycho": [
+        {
+          "Q": "#I trust the other player.",
+          "A": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ],
+      "PFeedback": [
+        {
+          "Q": "How positive was the feedback?",
+          "A": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ],
+      "NFeedback": [
+        {
+          "Q": "How negative was the feedback?",
+          "A": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ]
+    }
+  },
+  "report": {
+    "outputs": {
+      "Intercurrent-Psycho": {
+        "task@1@blk-fixation@11": {
+          "Question": "QQuestions",
+          "Blk1 Answer": "QAnswers",
+          "Answer Time": "QTimes"
+        }
+      },
+      "Feedback": {
+        "ending@note@12": {
+          "Question": "QQuestions",
+          "Answer": "QAnswers",
+          "Answer Time": "QTimes"
+        },
+        "feeding@emotional-sustenance@18": {
+          "Feeding Start Timestamp": "presentTimestamp",
+          "Feeding Start Trigger Delay": "feedingStart_triggerDelay"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "socketIO": {
+    "host": "127.0.0.1",
+    "port": 18765
+  },
+  "triggers": {
+    "enable": false
+  }
+}

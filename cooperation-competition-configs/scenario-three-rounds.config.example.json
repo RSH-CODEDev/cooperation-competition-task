@@ -1,0 +1,107 @@
+{
+  "socketIO": {
+    "host": "127.0.0.1",
+    "port": 18765
+  },
+  "triggers": {
+    "enable": false
+  },
+  "slides": {
+    "seasons": {
+      "task": {
+        "sections": [
+          {
+            "section": "note",
+            "slides": [
+              4
+            ],
+            "timeouts": [
+              5000
+            ],
+            "events": [
+              null
+            ],
+            "attunes": [
+              "next"
+            ]
+          },
+          {
+            "section": "main",
+            "rounds": 3,
+            "slides": [
+              5,
+              6,
+              7,
+              8
+            ],
+            "timeouts": [
+              3000,
+              "hastilySelection",
+              3000,
+              5000
+            ],
+            "events": [
+              null,
+              [
+                "ArrowLeft",
+                "ArrowRight"
+              ],
+              null,
+              null
+            ],
+            "attunes": [
+              "next",
+              "next",
+              "next",
+              "next"
+            ],
+            "triggers": [
+              "fixationStart",
+              null,
+              null,
+              "resultStart"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "manipulation": {
+    "questions": {
+      "Psycho": [
+        {
+          "Q": "#I like the other player.",
+          "A": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "Q": "#I believe the other player likes me.",
+          "A": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        }
+      ]
+    }
+  },
+  "report": {
+    "outputName": "M_Report_EN_Three_Round_Test",
+    "outputs": {
+      "Trial_Index": {
+        "task@1@main@5": {
+          "Round": "round"
+        }
+      }
+    }
+  }
+}

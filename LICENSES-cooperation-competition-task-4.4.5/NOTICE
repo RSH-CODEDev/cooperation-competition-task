@@ -1,0 +1,15 @@
+Cooperation and Competition Task 4.4.5
+English Windows x64 builds, roles A and B
+
+The project license is in LICENSE. Third-party notices and license texts are
+listed in THIRD_PARTY_LICENSES.json. Keep this directory with the builds.
+
+Dexie.js ships with its original NOTICE and Apache 2.0 license in app.asar.
+Readable copies are in third-party/. Electron and Chromium license files
+are at the root of each build. Carlito's OFL notice also travels with the fonts.
+
+See pendingVerification in THIRD_PARTY_LICENSES.json for outstanding items.
+
+The shipped InpOutx64 DLL is byte-identical to the DLL in the Highrez
+1.5.0.1 distribution. Its original MIT license is in third-party/.
+The component lockfile inventory and npm notices are alongside this file.
